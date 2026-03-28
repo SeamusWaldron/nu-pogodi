@@ -1,0 +1,13 @@
+# Binary
+nu-pogodi
+
+# Screenshots
+screenshot_*.png
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
